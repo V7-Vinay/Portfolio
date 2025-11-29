@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Black background */
+    --background: 0 0% 8%;
+    --foreground: 0 0% 98%;
+
+    /* Cards with subtle tint */
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    /* #D6B9FC - Lavender */
+    --primary: 270 86% 86%;
+    --primary-foreground: 0 0% 10%;
+
+    /* #838CE5 - Periwinkle */
+    --secondary: 236 69% 70%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 270 86% 86%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: 270 86% 86%;
+
+    --radius: 1rem;
+    
+    /* Modern gradients - black with lavender and periwinkle */
+    --gradient-primary: linear-gradient(135deg, hsl(270 86% 86%), hsl(236 69% 70%));
+    --gradient-accent: linear-gradient(135deg, hsl(236 69% 70%), hsl(270 86% 86%));
+    --gradient-hero: linear-gradient(180deg, hsl(0 0% 8%) 0%, hsl(270 86% 86% / 0.1) 50%, hsl(236 69% 70% / 0.1) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 12%), hsl(0 0% 15%));
+    --gradient-glow: radial-gradient(circle at 50% 50%, hsl(270 86% 86% / 0.2), hsl(236 69% 70% / 0.15), transparent 70%);
+    --gradient-text: linear-gradient(90deg, hsl(270 86% 86%), hsl(236 69% 70%));
+    --gradient-overlay: linear-gradient(135deg, hsl(270 86% 86% / 0.15), hsl(236 69% 70% / 0.15));
+    
+    /* Glowing shadows with lavender and periwinkle */
+    --shadow-primary: 0 0 50px hsl(270 86% 86% / 0.4);
+    --shadow-secondary: 0 0 50px hsl(236 69% 70% / 0.4);
+    --shadow-card: 0 10px 40px hsl(0 0% 0% / 0.8);
+    --shadow-blend: 0 0 60px hsl(270 86% 86% / 0.3), 0 0 80px hsl(236 69% 70% / 0.2);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 0 0% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  }
+}
